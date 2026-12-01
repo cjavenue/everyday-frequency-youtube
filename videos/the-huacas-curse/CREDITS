@@ -1,0 +1,28 @@
+CREDITS — The Huaca's Curse
+
+Narration voice
+  Kokoro TTS v1.0 (kokoro-onnx), voice "bm_george" (British English, male) — Apache License 2.0.
+  Phonemes for names set by hand in IPA; espeak-ng (via espeakng-loader) for the rest — GPL-3.0 (tool only, not distributed).
+
+Fonts
+  Caveat (Impallari Type) — SIL Open Font License 1.1 — github.com/google/fonts/tree/main/ofl/caveat
+  Reenie Beanie (James Grieshaber) — SIL Open Font License 1.1 — github.com/google/fonts/tree/main/ofl/reeniebeanie
+
+Picture
+  All drawings, maps and animation made in code (Python, NumPy, SciPy, Pillow) in a pen-and-wash sketchbook style
+  adapted from the Lemo-Opuscar style library ("Urban Sketch · Pen & Wash", grammar only). No photographs, footage or generated images.
+  The ceque map is schematic and not to scale; no survey or map data was used.
+
+Music and sound
+  Original score and all sound effects synthesised in code (NumPy/SciPy; plucked strings by Karplus–Strong physical modelling
+  from the Lemo-Opuscar toolkit, core/audio/pluck.py and sfx.py). No samples or recordings.
+
+Speech check
+  PocketSphinx (CMU Sphinx) with its default US English model — BSD-2-Clause.
+
+Toolkit
+  FFmpeg (libx264, AAC) — LGPL/GPL; Lemo-Opuscar library tools — see github.com/lemomo-ai/lemo-opuscar.
+
+Story
+  Kusi's tale is a retelling of an Andean folk-tale type (ancestor spirits of the ruins, the bad wind, the apacheta), not a recorded event.
+  Facts and sources: FACTS.md.

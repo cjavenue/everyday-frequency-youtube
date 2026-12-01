@@ -1,0 +1,84 @@
+{
+ "slug": "the-huacas-curse",
+ "title": "Never Take Gold From an Inca Shrine: The Huaca's Curse",
+ "duration_s": 238.67,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0
+ },
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "The rule older than the Inca"
+  },
+  {
+   "time": "0:11",
+   "title": "What is a huaca?"
+  },
+  {
+   "time": "0:24",
+   "title": "The shrines of Cusco"
+  },
+  {
+   "time": "0:39",
+   "title": "Three worlds and Supay"
+  },
+  {
+   "time": "1:04",
+   "title": "Kusi's hungry year"
+  },
+  {
+   "time": "1:41",
+   "title": "The apacheta"
+  },
+  {
+   "time": "2:01",
+   "title": "The golden figure"
+  },
+  {
+   "time": "2:12",
+   "title": "The bad wind"
+  },
+  {
+   "time": "2:32",
+   "title": "Dawn"
+  },
+  {
+   "time": "2:57",
+   "title": "Why the stories frighten"
+  },
+  {
+   "time": "3:27",
+   "title": "The old courtesies"
+  }
+ ],
+ "tags": [
+  "Inca folklore",
+  "Inca curse",
+  "huaca",
+  "wak'a",
+  "Andean legends",
+  "scary folklore",
+  "Inca mythology",
+  "Supay",
+  "Uku Pacha",
+  "apacheta",
+  "Pachamama",
+  "Apus mountain spirits",
+  "ceque system Cusco",
+  "Taki Onqoy",
+  "extirpation of idolatry",
+  "Quechua legends",
+  "Peru folklore",
+  "pen and wash animation"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/the-huacas-curse/the-huacas-curse.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/the-huacas-curse/the-huacas-curse-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/the-huacas-curse/the-huacas-curse.en-GB.srt",
+ "status": "ready to upload",
+ "platform": "youtube"
+}
