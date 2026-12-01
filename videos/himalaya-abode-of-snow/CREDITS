@@ -1,0 +1,24 @@
+CREDITS — Himalaya: Abode of Snow
+
+Picture
+- All animation drawn in code (HTML canvas) in the Watercolor Brush style of the Lemo-Opuscar style library (github.com/lemomo-ai/lemo-opuscar); its stroke engine (engine.js, MIT licence) was used. Films made with the library need no credit; it is listed here for transparency. Rendered with headless Chrome and encoded with FFmpeg (libx264).
+- Maps and cross-sections are schematic, drawn by hand in code; no map data, no national borders.
+- No photographs, footage, or images of real people.
+
+Narration
+- Voice: Kokoro v1.0 (kokoro-onnx), voice "bf_isabella" (British English), Apache-2.0. AI-generated.
+- Phonemes: espeak-ng (via kokoro-onnx), with hand-written IPA for names.
+- Speech check: faster-whisper with OpenAI Whisper "small" (CTranslate2 int8), MIT.
+
+Music and sound
+- Original score and all sound effects synthesised in code (NumPy, SciPy). No samples, no licensed music.
+
+Fonts (SIL Open Font License 1.1, via Fontsource)
+- Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+- Caveat — Impallari Type
+- IBM Plex Mono — IBM Corp.
+
+Toolkit
+- Lemo-Opuscar (render tools), Node.js, Puppeteer/Chrome, Python, FFmpeg.
+
+Facts and sources: see FACTS.md.
