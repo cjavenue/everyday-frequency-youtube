@@ -1,0 +1,12 @@
+CREDITS — Pyramids and Their Folklores
+
+Animation: drawn entirely in code (HTML Canvas 2D), Paper-cut Lightbox grammar from the Lemo-Opuscar style library (github.com/lemomo-ai/lemo-opuscar; grammar only, no demo assets used).
+Rendering toolkit: Lemo-Opuscar core render tools (headless Chromium via Playwright), FFmpeg 6.
+Music: original score synthesised in code (numpy/scipy): plucked harp, music box, reed and clay flute models, pads, hand drum. No samples.
+Sound effects: synthesised in code (wind, sea, river, fire, paper, light-switch shimmer, thumps). No recordings.
+Narration: AI-generated with Kokoro-82M (kokoro-onnx, v1.0), voice "bm_george" — Apache-2.0. Phonemes via espeak-ng (GPL-3.0, used as a tool) with hand-set IPA for names.
+Voice check: NVIDIA Parakeet TDT 0.6B v2 (int8 ONNX via sherpa-onnx) — CC-BY-4.0 model, Apache-2.0 runtime.
+Font: Cormorant Garamond by Christian Thalmann (Catharsis Fonts) — SIL Open Font License 1.1 (fonts/OFL.txt).
+Maps: the Nile map is schematic, drawn by hand in code; no survey or border data used.
+Figures: generic silhouettes; no real people depicted.
+Sources for facts: see FACTS.md.

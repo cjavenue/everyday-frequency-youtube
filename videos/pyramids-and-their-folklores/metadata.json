@@ -1,0 +1,84 @@
+{
+ "slug": "pyramids-and-their-folklores",
+ "title": "Giants, Floods and a Hidden Void: The Folklore of the Pyramids",
+ "duration_s": 233.05,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0
+ },
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "The question"
+  },
+  {
+   "time": "0:14",
+   "title": "The Great Pyramid"
+  },
+  {
+   "time": "0:37",
+   "title": "Herodotus and the slave-army myth"
+  },
+  {
+   "time": "1:04",
+   "title": "Joseph's granaries"
+  },
+  {
+   "time": "1:19",
+   "title": "Surid and the Flood"
+  },
+  {
+   "time": "1:36",
+   "title": "Legends of the Americas"
+  },
+  {
+   "time": "2:18",
+   "title": "The ground answers"
+  },
+  {
+   "time": "2:43",
+   "title": "Merer's logbook and the lost Nile"
+  },
+  {
+   "time": "3:12",
+   "title": "Wet sand"
+  },
+  {
+   "time": "3:26",
+   "title": "The hidden void"
+  },
+  {
+   "time": "3:39",
+   "title": "Every age's lamp"
+  }
+ ],
+ "tags": [
+  "pyramids",
+  "pyramid folklore",
+  "Great Pyramid of Giza",
+  "Egyptian pyramids",
+  "pyramid legends",
+  "Herodotus",
+  "Joseph's granaries",
+  "Surid",
+  "Cholula pyramid",
+  "Xelhua",
+  "Uxmal Pyramid of the Magician",
+  "Teotihuacan",
+  "Nanahuatzin",
+  "Diary of Merer",
+  "Ahramat Branch",
+  "ScanPyramids Big Void",
+  "how the pyramids were built",
+  "ancient Egypt history",
+  "paper cut animation"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores.en-GB.srt",
+ "status": "ready to upload"
+}
