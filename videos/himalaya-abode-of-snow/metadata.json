@@ -69,5 +69,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.en-GB.srt",
- "status": "ready to upload"
+ "status": "scheduled",
+ "scheduled_for": "2026-12-06T14:00:00Z",
+ "upload_post_job_id": "69dfd3e3df0042a9bd329acbd7ad3375",
+ "platform": "youtube"
 }

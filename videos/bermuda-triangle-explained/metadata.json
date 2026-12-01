@@ -79,5 +79,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.en-GB.srt",
- "status": "ready to upload"
+ "status": "scheduled",
+ "scheduled_for": "2026-12-03T14:00:00Z",
+ "upload_post_job_id": "3def455a4f974aebb542e2e67873606a",
+ "platform": "youtube"
 }

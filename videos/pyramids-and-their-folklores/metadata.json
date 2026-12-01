@@ -80,5 +80,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/pyramids-and-their-folklores/pyramids-and-their-folklores.en-GB.srt",
- "status": "ready to upload"
+ "status": "scheduled",
+ "scheduled_for": "2026-12-10T14:00:00Z",
+ "upload_post_job_id": "d48c8a3468e14cdfbd9f5d4df5c91917",
+ "platform": "youtube"
 }
