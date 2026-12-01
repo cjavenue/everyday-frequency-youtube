@@ -1,0 +1,30 @@
+CREDITS — The Bermuda Triangle: What Really Happened to Flight 19?
+
+Animation
+  Drawn entirely in code (HTML canvas 2D), rendered frame by frame in headless Chromium.
+  Style grammar: "Radar Sweep Documentary" from the Lemo-Opuscar film-style library
+  (github.com/lemomo-ai/lemo-opuscar). Render, still and contact-sheet tools from the same library.
+  No photos, footage or third-party artwork are used.
+
+Map data
+  Coastlines: Natural Earth 1:50m land (naturalearthdata.com, via github.com/nvkelso/natural-earth-vector).
+  Public domain. Coastlines only; no political borders are drawn. Routes, triangle, storm tracks,
+  Gulf Stream path and depth section are schematic and labelled as such.
+
+Narration
+  AI-generated voice: Kokoro-82M (v1.0, ONNX), voice "bm_george" (British English male).
+  Model licence: Apache-2.0 (github.com/thewh1teagle/kokoro-onnx; hexgrad/Kokoro-82M).
+  Phonemes: espeak-ng (GPL-3.0, used as a tool; nothing of it is in the film).
+  Speech check: Whisper base.en (MIT, OpenAI) run with sherpa-onnx (Apache-2.0).
+
+Music and sound effects
+  Original score and all sound effects synthesised in code (Python, NumPy, SciPy). No samples.
+
+Fonts (SIL Open Font License 1.1)
+  IBM Plex Sans — IBM (github.com/google/fonts/tree/main/ofl/ibmplexsans)
+  JetBrains Mono — JetBrains (github.com/google/fonts/tree/main/ofl/jetbrainsmono)
+
+Toolkit
+  Node.js, Puppeteer/Chromium, FFmpeg (libx264, AAC), Python 3.
+
+Facts and sources: see FACTS.md.
