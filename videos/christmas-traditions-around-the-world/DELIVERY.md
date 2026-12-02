@@ -1,5 +1,11 @@
 # DELIVERY — Christmas Traditions Around the World
 
+## Update (2 Dec 2026, on request)
+- Scenes now fill the whole frame like a Christmas card (no desk, book edges or centre fold); backdrops extended with mirrored edges so nothing is cropped.
+- All place labels drop into one fixed top-left spot so they never cover the main picture; opening title smaller and higher; end-scene lanterns lowered.
+- One label design throughout: cream card, red frame, gold rule, holly corners; Cinzel Decorative headings, Playfair Display italic subtitles.
+- Story, voice, timing, music and captions unchanged.
+
 ## Decisions and assumptions
 - **Skill / style:** Lemo-Opuscar · Paper Pop-up Book (chosen on the style card). Rendered in Canvas2D with faked macro depth (pre-blurred room, cut-out shadows) because the build machine has no GPU.
 - **Transitions:** every scene change is a 0.8 s eased cross-dissolve with both scenes drawn (project rule overrides the style's page turns).
@@ -33,7 +39,7 @@ Fable chosen: clearest on the check and a warm storyteller tone that suits a pic
 - 1920×1080, 30 fps, H.264 + AAC 192k.
 
 ## File size
-98.6 MB (CRF 19 single pass) — under GitHub's 100 MB limit, so no re-encode was needed. (Lossless-quality intermediate was 615 MB.)
+93.2 MB (CRF 19 single pass) — under GitHub's 100 MB limit, so no re-encode was needed. (First version was 98.6 MB.)
 
 ## Worth a listen
 Names the offline recogniser cannot confirm (check by ear):

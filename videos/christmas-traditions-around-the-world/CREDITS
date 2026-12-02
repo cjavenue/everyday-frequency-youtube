@@ -5,10 +5,11 @@ Narration voice
   Phonemes for names set by hand in IPA; espeak-ng (via espeakng-loader) for the rest — GPL-3.0 (tool only, not distributed).
 
 Fonts
-  Fredoka, Lilita One, IM Fell English — SIL Open Font License 1.1 (Google Fonts, via the Lemo-Opuscar library core/fonts).
+  Cinzel Decorative (Natanael Gama) and Playfair Display (Claus Eggers Sørensen) — labels and titles — SIL Open Font License 1.1 (via Fontsource).
+  Fredoka, Lilita One, IM Fell English — captions and props — SIL Open Font License 1.1 (via the Lemo-Opuscar library core/fonts).
 
 Picture
-  All drawings and animation made in code (HTML Canvas 2D, rendered with headless Chromium/Playwright) in a paper pop-up book style
+  All drawings and animation made in code (HTML Canvas 2D, rendered with headless Chromium/Playwright) in a paper pop-up Christmas-card style
   adapted from the Lemo-Opuscar style library ("Paper Pop-up Book", grammar only). No photographs, footage or generated images.
   No real people are drawn; the 1848 newspaper card is schematic and shows only a tree. No brand logos are shown.
 
