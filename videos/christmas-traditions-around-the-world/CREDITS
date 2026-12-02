@@ -1,0 +1,24 @@
+CREDITS — Christmas Traditions Around the World
+
+Narration voice
+  Kokoro TTS v1.0 (kokoro-onnx), voice "bm_fable" (British English, male) — Apache License 2.0.
+  Phonemes for names set by hand in IPA; espeak-ng (via espeakng-loader) for the rest — GPL-3.0 (tool only, not distributed).
+
+Fonts
+  Fredoka, Lilita One, IM Fell English — SIL Open Font License 1.1 (Google Fonts, via the Lemo-Opuscar library core/fonts).
+
+Picture
+  All drawings and animation made in code (HTML Canvas 2D, rendered with headless Chromium/Playwright) in a paper pop-up book style
+  adapted from the Lemo-Opuscar style library ("Paper Pop-up Book", grammar only). No photographs, footage or generated images.
+  No real people are drawn; the 1848 newspaper card is schematic and shows only a tree. No brand logos are shown.
+
+Music and sound
+  Original score (music box, pizzicato, pads, bells) and all paper foley synthesised in code (NumPy/SciPy). No samples or recordings.
+
+Speech check
+  PocketSphinx (CMU Sphinx) with its default US English model — BSD-2-Clause.
+
+Toolkit
+  FFmpeg (libx264, AAC) — LGPL/GPL; Lemo-Opuscar library tools — github.com/lemomo-ai/lemo-opuscar.
+
+Facts and sources: FACTS.md.
