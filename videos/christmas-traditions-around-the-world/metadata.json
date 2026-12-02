@@ -88,6 +88,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/christmas-traditions-around-the-world/christmas-traditions-around-the-world.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/christmas-traditions-around-the-world/christmas-traditions-around-the-world-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/christmas-traditions-around-the-world/christmas-traditions-around-the-world.en-GB.srt",
- "status": "ready to upload",
- "platform": "youtube"
+ "status": "scheduled",
+ "platform": "youtube",
+ "scheduled_for": "2026-12-17T14:00:00Z",
+ "upload_post_job_id": "25bcbfa1e3014f4eb6213a7fc501e899"
 }
