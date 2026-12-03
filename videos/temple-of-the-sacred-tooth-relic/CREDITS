@@ -1,0 +1,23 @@
+CREDITS — The Temple of the Sacred Tooth Relic (temple-of-the-sacred-tooth-relic)
+
+Narration
+- AI voice: Kokoro-82M, voice "bm_george" (British English male), run through kokoro-onnx (MIT). Model weights Apache-2.0 (hexgrad/Kokoro-82M).
+- Phonemes: espeak-ng (en-GB) via espeakng-loader (GPL-3.0 tool, used for processing only), with hand-written IPA for every name and place.
+- Speech-recognition check: OpenAI Whisper base.en (MIT), via sherpa-onnx (Apache-2.0).
+
+Music and sound
+- Original score and all sound effects synthesised in code (Python, NumPy, SciPy) for this film. No samples, no library music.
+
+Animation
+- Every frame drawn in code on an HTML canvas (Chromium via Playwright), in a style inspired by the visual grammar of Dunhuang cave murals (flat mineral colours, iron-wire line, aged mud wall). No photographs, footage or copyrighted artwork.
+- Style recipe and approach: huashu-art-motion (MIT, alchaincyf), "55_dunhuang" research recipe; scene code written new for this film.
+- Maps of India and Sri Lanka: hand-drawn schematic outlines, not survey data (marked "Schematic · not to scale" on screen).
+
+Fonts (SIL Open Font License 1.1)
+- Marcellus — Brian J. Bonislawsky (Astigmatic)
+- EB Garamond — The EB Garamond Project Authors
+
+Toolkit
+- FFmpeg (LGPL/GPL) for encoding; pyloudnorm (MIT) for loudness measurement.
+
+Facts and sources: see FACTS.md.

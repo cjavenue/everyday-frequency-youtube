@@ -1,0 +1,77 @@
+{
+ "slug": "temple-of-the-sacred-tooth-relic",
+ "title": "A Princess Hid It in Her Hair: The Temple of the Tooth",
+ "duration_s": 243.0,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0
+ },
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "The temple by the lake"
+  },
+  {
+   "time": "0:26",
+   "title": "The legend of the tooth"
+  },
+  {
+   "time": "0:50",
+   "title": "The voyage to Lanka"
+  },
+  {
+   "time": "1:22",
+   "title": "The relic and the crown"
+  },
+  {
+   "time": "2:01",
+   "title": "Danger and survival"
+  },
+  {
+   "time": "2:24",
+   "title": "The temple we see today"
+  },
+  {
+   "time": "2:50",
+   "title": "The daily rituals"
+  },
+  {
+   "time": "3:04",
+   "title": "The Esala Perahera"
+  },
+  {
+   "time": "3:23",
+   "title": "A world heritage site"
+  }
+ ],
+ "tags": [
+  "Temple of the Tooth",
+  "Temple of the Sacred Tooth Relic",
+  "Sri Dalada Maligawa",
+  "Dalada Maligawa",
+  "Kandy",
+  "Kandy Sri Lanka",
+  "Sri Lanka history",
+  "tooth relic of the Buddha",
+  "Buddhist relic",
+  "Princess Hemamali",
+  "Prince Dantha",
+  "Esala Perahera",
+  "Kandy Esala Perahera",
+  "Sacred City of Kandy",
+  "UNESCO World Heritage Sri Lanka",
+  "Sri Lankan folklore",
+  "Buddhist heritage",
+  "Siri Dalada Vandanawa",
+  "history explained"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic.en-GB.srt",
+ "status": "ready to upload",
+ "platform": "youtube"
+}
