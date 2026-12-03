@@ -5,6 +5,7 @@
 **Length:** 4:03 (243.0 s) · 1920×1080 · 30 fps · H.264 + AAC 192 kHz-48k · British English
 
 ## Decisions and assumptions
+- Palette roles: background earth red #92342d / cream wall #e6d9bf (night scenes deep brown #2a1712); panels malachite #3e919c and teal #1f5f6a; text cream #f3e6c8 on dark plates #241512; accent gold #d8b05a (relic, crowns, highlights). Type: Marcellus for titles, EB Garamond for labels.
 - Topic read as "Temple of the Sacred Tooth Relic" (the brief said "scared"). Angle: legend → why it mattered (relic = right to rule) → danger and survival (turning point) → how it is honoured today.
 - Style is Dunhuang mural grammar (flat mineral pigments, red-brown iron-wire line, sawtooth mountains, aged mud wall with cracks), reinterpreted for Sri Lankan subjects: the Kandy temple, Kandyan roofs and Octagon, a dagoba, the Perahera tusker. No real people; all figures are simple, mixed skin tones, side or small views.
 - The skill's "three directions" gate was not run as a question (project rule: no waiting after the style card). The one direction was tested on stills first and refined twice.
@@ -52,3 +53,6 @@ George tied for clearest, has the calmest, lowest register for a reverent herita
 - 1:50 — "King Vimaladharmasuriya the First" (long name; heard as "Wimbledon Musuria")
 - 0:39–0:49 — "King Guhasiva … Princess Hemamali … Prince Dantha"
 - 3:04 — "the Esala Perahera" (heard as "Asalapara")
+
+## Posting
+Scheduled on YouTube via Upload-Post (profile "default"): **Sun 20 Dec 2026, 14:00 UTC (19:30 Sri Lanka)**, job 2f2a9b98fc564848b7deaece5ca9012d. Public, Education, en-GB, not made for kids, synthetic media flagged, cover as thumbnail, English (UK) subtitles. Uploads used this cycle: 6 of 10.

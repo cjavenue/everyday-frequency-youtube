@@ -72,6 +72,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/temple-of-the-sacred-tooth-relic/temple-of-the-sacred-tooth-relic.en-GB.srt",
- "status": "ready to upload",
- "platform": "youtube"
+ "status": "scheduled",
+ "platform": "youtube",
+ "scheduled_for": "2026-12-20T14:00:00Z",
+ "upload_post_job_id": "2f2a9b98fc564848b7deaece5ca9012d"
 }
