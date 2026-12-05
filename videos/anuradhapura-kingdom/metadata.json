@@ -67,6 +67,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom/anuradhapura-kingdom.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom/anuradhapura-kingdom-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom/anuradhapura-kingdom.en-GB.srt",
- "status": "ready to upload",
- "platform": "youtube"
+ "status": "scheduled",
+ "platform": "youtube",
+ "scheduled_for": "2026-12-24T14:00:00Z",
+ "upload_post_job_id": "fec50258232043c0a88e2f62069ae479"
 }
