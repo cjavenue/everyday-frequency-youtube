@@ -1,0 +1,24 @@
+CREDITS — The Anuradhapura Kingdom (anuradhapura-kingdom)
+
+Narration
+- AI voice: Kokoro-82M, voice "bf_isabella" (British English female), run through kokoro-onnx (MIT). Model weights Apache-2.0 (hexgrad/Kokoro-82M).
+- Phonemes: espeak-ng (en-GB) via espeakng-loader (GPL-3.0 tool, used for processing only), with hand-written IPA for every name and place.
+- Speech-recognition check: OpenAI Whisper base.en (MIT), via sherpa-onnx (Apache-2.0).
+
+Music and sound
+- Original score and all sound effects synthesised in code (Python, NumPy, SciPy) for this film. No samples, no library music.
+
+Animation
+- Every frame drawn in code on an HTML canvas (Chromium via Playwright) in the "Watercolor Brush" style of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; stroke engine engine.js reused, scene code written new for this film).
+- Maps of Sri Lanka, South India and the Indian Ocean routes: hand-drawn schematic outlines, not survey data (marked "Schematic · not to scale" on screen).
+- People are simple, generic figures; no real person is depicted.
+
+Fonts (SIL Open Font License 1.1, from github.com/google/fonts)
+- Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+- Caveat — Impallari Type
+- IBM Plex Mono — IBM Corp.
+
+Toolkit
+- FFmpeg (LGPL/GPL) for encoding and loudness measurement; Node.js and Playwright for rendering.
+
+Facts and sources: see FACTS.md.
