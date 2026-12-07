@@ -1,76 +1,78 @@
 {
- "slug": "himalaya-abode-of-snow",
- "title": "The Highest Rock on Earth Was a Sea Floor: Himalaya's Story",
- "duration_s": 255.47,
- "format": {
-  "width": 1920,
-  "height": 1080,
-  "fps": 30,
-  "video": "H.264",
-  "audio": "AAC 192k",
-  "loudness_lufs": -14.0
- },
- "chapters": [
-  {
-   "time": "0:00",
-   "title": "The seabed in the sky"
+  "slug": "himalaya-abode-of-snow",
+  "title": "The Highest Rock on Earth Was a Sea Floor: Himalaya's Story",
+  "duration_s": 255.47,
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video": "H.264",
+    "audio": "AAC 192k",
+    "loudness_lufs": -14.0
   },
-  {
-   "time": "0:19",
-   "title": "The abode of snow"
-  },
-  {
-   "time": "0:43",
-   "title": "How a sea became a summit"
-  },
-  {
-   "time": "1:19",
-   "title": "Measuring Peak XV"
-  },
-  {
-   "time": "1:50",
-   "title": "Homes of the gods"
-  },
-  {
-   "time": "2:25",
-   "title": "A goddess and the yeti"
-  },
-  {
-   "time": "3:04",
-   "title": "Holding back"
-  },
-  {
-   "time": "3:39",
-   "title": "Water for two billion"
-  }
- ],
- "tags": [
-  "Himalaya",
-  "Himalayas",
-  "Himalaya history",
-  "Himalayan folklore",
-  "sacred mountains",
-  "Mount Kailash",
-  "Mount Everest",
-  "Chomolungma",
-  "Sagarmatha",
-  "Miyolangsangma",
-  "yeti",
-  "yeti DNA",
-  "how the Himalayas formed",
-  "India Asia collision",
-  "Tethys Ocean",
-  "Radhanath Sikdar",
-  "Kangchenjunga",
-  "Machapuchare",
-  "prayer flags",
-  "Himalayan glaciers"
- ],
- "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.mp4",
- "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow-cover.jpg",
- "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.en-GB.srt",
- "status": "scheduled",
- "scheduled_for": "2026-12-06T14:00:00Z",
- "upload_post_job_id": "69dfd3e3df0042a9bd329acbd7ad3375",
- "platform": "youtube"
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "The seabed in the sky"
+    },
+    {
+      "time": "0:19",
+      "title": "The abode of snow"
+    },
+    {
+      "time": "0:43",
+      "title": "How a sea became a summit"
+    },
+    {
+      "time": "1:19",
+      "title": "Measuring Peak XV"
+    },
+    {
+      "time": "1:50",
+      "title": "Homes of the gods"
+    },
+    {
+      "time": "2:25",
+      "title": "A goddess and the yeti"
+    },
+    {
+      "time": "3:04",
+      "title": "Holding back"
+    },
+    {
+      "time": "3:39",
+      "title": "Water for two billion"
+    }
+  ],
+  "tags": [
+    "Himalaya",
+    "Himalayas",
+    "Himalaya history",
+    "Himalayan folklore",
+    "sacred mountains",
+    "Mount Kailash",
+    "Mount Everest",
+    "Chomolungma",
+    "Sagarmatha",
+    "Miyolangsangma",
+    "yeti",
+    "yeti DNA",
+    "how the Himalayas formed",
+    "India Asia collision",
+    "Tethys Ocean",
+    "Radhanath Sikdar",
+    "Kangchenjunga",
+    "Machapuchare",
+    "prayer flags",
+    "Himalayan glaciers"
+  ],
+  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.mp4",
+  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow-cover.jpg",
+  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/himalaya-abode-of-snow/himalaya-abode-of-snow.en-GB.srt",
+  "status": "published",
+  "scheduled_for": "2026-12-06T14:00:00Z",
+  "upload_post_job_id": "69dfd3e3df0042a9bd329acbd7ad3375",
+  "platform": "youtube",
+  "published_at": "2026-12-06T14:00:25Z",
+  "youtube_url": "https://www.youtube.com/watch?v=CfASmLyS_-4"
 }
