@@ -1,88 +1,88 @@
 {
-  "slug": "bermuda-triangle-explained",
-  "title": "The Bermuda Triangle: What Really Happened to Flight 19?",
-  "duration_s": 245.63,
-  "format": {
-    "width": 1920,
-    "height": 1080,
-    "fps": 30,
-    "video": "H.264",
-    "audio": "AAC 192k",
-    "loudness_lufs": -14.0
+ "slug": "bermuda-triangle-explained",
+ "title": "The Bermuda Triangle: What Really Happened to Flight 19?",
+ "duration_s": 245.63,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0
+ },
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "Five bombers vanish"
   },
-  "chapters": [
-    {
-      "time": "0:00",
-      "title": "Five bombers vanish"
-    },
-    {
-      "time": "0:24",
-      "title": "What is the Bermuda Triangle?"
-    },
-    {
-      "time": "0:48",
-      "title": "Flight 19: lost over the sea"
-    },
-    {
-      "time": "1:21",
-      "title": "The search plane and the flame"
-    },
-    {
-      "time": "1:44",
-      "title": "USS Cyclops"
-    },
-    {
-      "time": "2:11",
-      "title": "How the legend grew"
-    },
-    {
-      "time": "2:28",
-      "title": "A librarian checks the records"
-    },
-    {
-      "time": "2:51",
-      "title": "What Lloyd's and the Coast Guard found"
-    },
-    {
-      "time": "3:10",
-      "title": "What really sinks ships here"
-    },
-    {
-      "time": "3:25",
-      "title": "Deep water and true north"
-    },
-    {
-      "time": "3:45",
-      "title": "The verdict"
-    }
-  ],
-  "tags": [
-    "bermuda triangle",
-    "bermuda triangle explained",
-    "bermuda triangle mystery",
-    "flight 19",
-    "uss cyclops",
-    "devil's triangle",
-    "bermuda triangle facts",
-    "bermuda triangle debunked",
-    "unsolved mysteries of the sea",
-    "ocean mysteries",
-    "larry kusche",
-    "gulf stream",
-    "puerto rico trench",
-    "navy history",
-    "missing planes",
-    "ships lost at sea",
-    "history explained",
-    "science explained"
-  ],
-  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.mp4",
-  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained-cover.jpg",
-  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.en-GB.srt",
-  "status": "published",
-  "scheduled_for": "2026-12-03T14:00:00Z",
-  "upload_post_job_id": "3def455a4f974aebb542e2e67873606a",
-  "platform": "youtube",
-  "published_at": "2026-12-03T14:00:19Z",
-  "youtube_url": "https://www.youtube.com/watch?v=OBBWYRfWhUA"
+  {
+   "time": "0:24",
+   "title": "What is the Bermuda Triangle?"
+  },
+  {
+   "time": "0:48",
+   "title": "Flight 19: lost over the sea"
+  },
+  {
+   "time": "1:21",
+   "title": "The search plane and the flame"
+  },
+  {
+   "time": "1:44",
+   "title": "USS Cyclops"
+  },
+  {
+   "time": "2:11",
+   "title": "How the legend grew"
+  },
+  {
+   "time": "2:28",
+   "title": "A librarian checks the records"
+  },
+  {
+   "time": "2:51",
+   "title": "What Lloyd's and the Coast Guard found"
+  },
+  {
+   "time": "3:10",
+   "title": "What really sinks ships here"
+  },
+  {
+   "time": "3:25",
+   "title": "Deep water and true north"
+  },
+  {
+   "time": "3:45",
+   "title": "The verdict"
+  }
+ ],
+ "tags": [
+  "bermuda triangle",
+  "bermuda triangle explained",
+  "bermuda triangle mystery",
+  "flight 19",
+  "uss cyclops",
+  "devil's triangle",
+  "bermuda triangle facts",
+  "bermuda triangle debunked",
+  "unsolved mysteries of the sea",
+  "ocean mysteries",
+  "larry kusche",
+  "gulf stream",
+  "puerto rico trench",
+  "navy history",
+  "missing planes",
+  "ships lost at sea",
+  "history explained",
+  "science explained"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/bermuda-triangle-explained/bermuda-triangle-explained.en-GB.srt",
+ "status": "published",
+ "scheduled_for": "2026-12-03T14:00:00Z",
+ "upload_post_job_id": "3def455a4f974aebb542e2e67873606a",
+ "platform": "youtube",
+ "published_at": "2026-12-03T14:00:19Z",
+ "youtube_url": "https://www.youtube.com/watch?v=OBBWYRfWhUA"
 }
