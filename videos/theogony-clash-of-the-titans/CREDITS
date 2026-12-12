@@ -1,0 +1,26 @@
+THEOGONY: CLASH OF THE TITANS: CREDITS
+
+Narration
+- Voice: Kokoro TTS v1.0 (kokoro-onnx), voice "bm_george" (British male). Apache-2.0 licence. AI-generated narration.
+- Names spoken from hand-set IPA phonemes (espeak-ng en-gb phonemiser for the rest of each line).
+
+Picture
+- All scenes painted in code with the Lemo-Opuscar "Impasto (palette knife)" engine (impasto.js / plate.js, github.com/lemomo-ai/lemo-opuscar), MIT licence.
+- Reference illustrations, figures, camera moves and compositing written for this film (Canvas 2D, WebGL2, OpenCV). No photographs, footage, ancient artworks or real people are used.
+- Look and mood set by CJ's storyboard (supplied reference image), used for colour and mood only.
+
+Music and sound
+- Original score made in code (numpy synthesis; harp and pizzicato bass from Lemo-Opuscar's physically modelled string engine, pluck.py, MIT).
+- Sound effects synthesised in code (Lemo-Opuscar sfx.py, MIT, plus film-specific synthesis).
+- No samples, recordings or third-party music.
+
+Fonts
+- None: the film has no on-screen text.
+
+Facts
+- Hesiod, Theogony, tr. H. G. Evelyn-White (1914), public domain (Perseus/Perseids, Open Maricopa, Fordham Sourcebook).
+- Apollodorus, The Library, tr. J. G. Frazer (1921), public domain (Perseus/Perseids, Topostext).
+- Homer, Iliad 15.187–193. Encyclopaedic summaries: Wikipedia; World History Encyclopedia; Theoi.com; LibreTexts; Brown University (Joukowsky Institute); Mythopedia.
+
+Toolkit
+- Lemo-Opuscar (render, TTS wrapper, sfx), Playwright + headless Chromium, OpenCV, NumPy/SciPy, soxr, PocketSphinx (speech check), FFmpeg (H.264/AAC).
