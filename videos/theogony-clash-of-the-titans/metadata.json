@@ -79,5 +79,7 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.en-GB.srt",
- "status": "ready to upload"
+ "status": "scheduled",
+ "scheduled_for": "2026-12-27T14:00:00Z",
+ "upload_post_job_id": "a0828177e6a646f290e4c8d19204ac35"
 }
