@@ -67,7 +67,9 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom-dunhuang/anuradhapura-kingdom-dunhuang.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom-dunhuang/anuradhapura-kingdom-dunhuang-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/anuradhapura-kingdom-dunhuang/anuradhapura-kingdom-dunhuang.en-GB.srt",
- "status": "ready to upload",
+ "status": "scheduled",
  "platform": "youtube",
- "style": "Dunhuang mural (huashu-art-motion 20_dunhuang), direction A"
+ "style": "Dunhuang mural (huashu-art-motion 20_dunhuang), direction A",
+ "scheduled_for": "2026-12-31T14:00:00Z",
+ "upload_post_job_id": "839153d92cd6400a9d114dabdb683616"
 }
