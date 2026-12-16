@@ -8,6 +8,11 @@
 - Transitions: 0.9 s eased dissolves only; incoming shots start painting 1.3 s early so no dissolve lands on a bare wall.
 - The watercolour version stays scheduled for Thu 24 Dec; this one is a separate video.
 
+## Update, 16 Dec 2026 (CJ's review)
+- Removed elements that did not explain themselves: the J–D month boxes and two walking figures in the rain shot (1:50), the dotted 377 BC–1017 AD bar on the map (0:37; replaced by a small note "capital until 1017 AD"), and the box-shaped fields beside the Yoda Ela canal (2:22).
+- Rice fields everywhere are now plain mural green with rows of rice shoots, with no box outlines.
+- Everything else unchanged. Re-rendered and re-checked: −14.0 LUFS, −1.4 dBFS true peak, 0 black frames, 94.4 MB.
+
 ## Voice
 Same script, same speech-recognition check (Whisper base.en) on all four British voices, speed matched to about 135–145 wpm:
 
