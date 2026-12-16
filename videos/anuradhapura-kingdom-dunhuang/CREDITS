@@ -1,0 +1,26 @@
+CREDITS — The Anuradhapura Kingdom, Dunhuang mural version (anuradhapura-kingdom-dunhuang)
+
+Narration
+- AI voice: Kokoro-82M, voice "bf_isabella" (British English female), run through kokoro-onnx (MIT). Model weights Apache-2.0 (hexgrad/Kokoro-82M).
+- Phonemes: espeak-ng (en-GB) via espeakng-loader (GPL-3.0 tool, used for processing only), with hand-written IPA for every name and place.
+- Speech-recognition check: OpenAI Whisper base.en (MIT), via sherpa-onnx (Apache-2.0).
+
+Music and sound
+- Original score and all sound effects synthesised in code (Python, NumPy, SciPy) for this film. No samples, no library music.
+
+Animation
+- Every frame drawn in code on an HTML canvas (Chromium via Playwright) in the style of the Mogao cave murals (Dunhuang, High Tang), following the "20_dunhuang" recipe of huashu-art-motion v1.3.1 by 花叔 (github.com/alchaincyf/huashu-art-motion, MIT). Helper libraries util.js, paint.js, kit.js and rig.js reused; the apsara and cloud drawings adapted from its 20_dunhuang scene; all scene code for this film written new.
+- Rendered with the frame renderer of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+- Maps of Sri Lanka, South India and the Indian Ocean routes: hand-drawn schematic outlines, not survey data (marked "Schematic · not to scale" on screen).
+- People are simple, generic figures; no real person is depicted.
+
+Fonts (SIL Open Font License 1.1, from github.com/google/fonts)
+- Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+- Caveat — Impallari Type
+- (Cormorant italic is used on the end card)
+- IBM Plex Mono — IBM Corp.
+
+Toolkit
+- FFmpeg (LGPL/GPL) for encoding and loudness measurement; Node.js and Playwright for rendering.
+
+Facts and sources: see FACTS.md.
