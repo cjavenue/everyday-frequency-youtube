@@ -68,6 +68,8 @@
  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya.mp4",
  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya-cover.jpg",
  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya.en-GB.srt",
- "status": "ready to upload",
- "platform": "youtube"
+ "status": "scheduled",
+ "platform": "youtube",
+ "scheduled_for": "2027-01-03T14:00:00Z",
+ "upload_post_job_id": "57a93deeb29848e384124d5ef64550f6"
 }
