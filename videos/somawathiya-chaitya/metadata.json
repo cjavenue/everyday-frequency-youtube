@@ -1,0 +1,73 @@
+{
+ "slug": "somawathiya-chaitya",
+ "title": "The Stupa the River Left Behind: Somawathiya, Sri Lanka",
+ "duration_s": 203.87,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0
+ },
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "A stupa in elephant country"
+  },
+  {
+   "time": "0:14",
+   "title": "What Somawathiya is"
+  },
+  {
+   "time": "0:41",
+   "title": "The chronicle's story"
+  },
+  {
+   "time": "1:22",
+   "title": "The river moved"
+  },
+  {
+   "time": "1:38",
+   "title": "Lost and found again"
+  },
+  {
+   "time": "2:06",
+   "title": "Restoration and the inner stupa"
+  },
+  {
+   "time": "2:30",
+   "title": "Elephants and floods"
+  },
+  {
+   "time": "2:56",
+   "title": "A debated identity"
+  }
+ ],
+ "tags": [
+  "Somawathiya",
+  "Somawathiya Chaitya",
+  "Somawathi Stupa",
+  "Somawathiya National Park",
+  "Sri Lanka history",
+  "Buddha tooth relic",
+  "right tooth relic",
+  "Polonnaruwa",
+  "Mahaweli River",
+  "Sri Lankan stupa",
+  "Buddhist heritage",
+  "ancient Sri Lanka",
+  "Kanittha Tissa",
+  "Princess Somawathi",
+  "Wilgam Vehera",
+  "Sri Lanka elephants",
+  "lost temples",
+  "archaeology explained",
+  "history explained"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/somawathiya-chaitya/somawathiya-chaitya.en-GB.srt",
+ "status": "ready to upload",
+ "platform": "youtube"
+}

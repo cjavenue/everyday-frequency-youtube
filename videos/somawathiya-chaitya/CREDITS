@@ -1,0 +1,23 @@
+CREDITS — Somawathiya: The Stupa the River Left Behind (somawathiya-chaitya)
+
+Narration
+- AI voice: Kokoro-82M, voice "bm_george" (British English male), run through kokoro-onnx (MIT). Model weights Apache-2.0 (hexgrad/Kokoro-82M).
+- Phonemes: espeak-ng (en-GB) via kokoro-onnx's phonemizer (processing only), with hand-written IPA for every Sri Lankan name and place.
+- Speech-recognition check: OpenAI Whisper small.en (MIT), run through sherpa-onnx (Apache-2.0).
+
+Music and sound
+- Original score (D pentatonic pads, plucks and bells) and all ambience (water, birds, crickets, elephant rumbles) synthesised in code (Python, NumPy, SciPy) for this film. No samples and no library music.
+
+Animation
+- Every frame rendered in code with the Limewash automata C++ software renderer (CJ's style kit: limewash.h, studio.h). Scene, stupa, terrace, floodplain and cut-away builders written new for this film.
+- No photographs, footage or copyrighted artwork. The stupa, terrace and landscape are toy-like interpretations, not survey models.
+- The river-course scene is marked "Not to scale" and the cut-away is marked "Schematic cut-away" on screen.
+
+Fonts (SIL Open Font License 1.1)
+- Crimson Text — Sebastian Kosch
+- DM Sans — Colophon Foundry / Google Fonts contributors
+
+Toolkit
+- clang++ (Apache-2.0 with LLVM exception), FFmpeg with libx264 (GPL) for encoding, cairo/cairocffi (LGPL/BSD) for on-screen text, pyloudnorm (MIT) for loudness.
+
+Facts and sources: see FACTS.md.
