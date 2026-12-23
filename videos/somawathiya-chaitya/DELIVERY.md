@@ -64,5 +64,17 @@ Chosen: **bm_george**. Its clarity is close to the best (bf_emma). It has the ca
 - 3:01: "Wilgam Vehera, near Seruwila" (heard as "Wilgum Veyhara near Sarawilla").
 - 0:01 and 2:45: "Mahaweli" (heard as "Maho'eli").
 
+## Update, 23 Dec 2026: flicker-free re-render
+CJ reported flickering at 0:16, 0:41, 1:08, 1:22, 1:39, 2:20, 2:49 and 3:01. Frame-by-frame checks (three consecutive grain-free frames, second difference) found five causes, now fixed in the Limewash kit:
+- Huge ground faces lost depth precision after near-plane clipping, which made false shadow and a moving diagonal edge (1:22) and stripes on banks (1:39, 2:49). Faces are now split at 30 m.
+- Low-sun shadow acne on ground and bank tops (dusk and golden hour): a slope-scaled shadow bias was added.
+- Plaster pores, water wavelets and glints sparkled once they were finer than a pixel (1:08 dome, 0:41 and 2:49 water): they are now band-limited to pixel size.
+- Contact shading switched off near the frame edge, leaving a lighter inset rectangle: samples are now clamped.
+- Thin reed rods at the banks (1:39, 3:01) were replaced by reed clumps.
+- Encode: the moving grain was lowered (0.023/0.006 → 0.014/0.0035) and the hqdn3d filter dropped, so the 3.55 Mb/s two-pass encode no longer makes textures swim.
+
+Measured flicker (share of pixels, encoded files, old → new): 0:16 0.52→0.44%, 0:50 1.14→1.07%, 1:08 6.30→3.87%, 1:39 1.10→0.05%, 2:20 1.58→1.57%, 2:49 1.15→0.97%, 3:01 0.08→0.04%.
+Re-checked on the new MP4: −14.0 LUFS integrated, −1.7 dBTP true peak, LRA 3.7 LU, no black frames, no decode errors, 1920×1080 at 30 fps, 203.9 s. File size: 291.8 MB at CRF 18 → 95.7 MB two-pass. Script, voice, music, captions and timings are unchanged.
+
 ## Blocked steps
 - None.
