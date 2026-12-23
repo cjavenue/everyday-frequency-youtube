@@ -1,86 +1,85 @@
 {
-  "slug": "theogony-clash-of-the-titans",
-  "title": "The Titan Who Swallowed His Children: Theogony, Clash of the Titans",
-  "duration_s": 253.0,
-  "format": {
-    "width": 1920,
-    "height": 1080,
-    "fps": 30,
-    "video": "H.264",
-    "audio": "AAC 192k",
-    "loudness_lufs": -14.0,
-    "true_peak_dbfs": -1.2
+ "slug": "theogony-clash-of-the-titans",
+ "title": "The Titan Who Swallowed His Children: Theogony, Clash of the Titans",
+ "duration_s": 253.0,
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "video": "H.264",
+  "audio": "AAC 192k",
+  "loudness_lufs": -14.0,
+  "true_peak_dbfs": -1.2
+ },
+ "style": "lemo-opuscar / Impasto (palette knife)",
+ "voice": "Kokoro bm_george",
+ "chapters": [
+  {
+   "time": "0:00",
+   "title": "Out of Chaos"
   },
-  "style": "lemo-opuscar / Impasto (palette knife)",
-  "voice": "Kokoro bm_george",
-  "chapters": [
-    {
-      "time": "0:00",
-      "title": "Out of Chaos"
-    },
-    {
-      "time": "0:29",
-      "title": "Cronus overthrows the Sky"
-    },
-    {
-      "time": "0:55",
-      "title": "A father who swallows his children"
-    },
-    {
-      "time": "1:18",
-      "title": "Zeus hidden on Crete"
-    },
-    {
-      "time": "1:47",
-      "title": "The drink"
-    },
-    {
-      "time": "2:04",
-      "title": "The gods set free"
-    },
-    {
-      "time": "2:26",
-      "title": "Ten years of war: the Titanomachy"
-    },
-    {
-      "time": "3:00",
-      "title": "Into Tartarus"
-    },
-    {
-      "time": "3:22",
-      "title": "The Giants rise"
-    },
-    {
-      "time": "3:44",
-      "title": "Zeus rules from Olympus"
-    }
-  ],
-  "tags": [
-    "Theogony",
-    "Hesiod Theogony",
-    "Clash of the Titans",
-    "Titanomachy",
-    "Gigantomachy",
-    "Greek mythology",
-    "Greek myths explained",
-    "Cronus",
-    "Kronos",
-    "Zeus",
-    "Rhea and Cronus",
-    "Uranus Greek god",
-    "Tartarus",
-    "Olympian gods",
-    "Zeus vs Titans",
-    "origin of the Greek gods",
-    "Greek creation myth",
-    "animated mythology",
-    "impasto animation"
-  ],
-  "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.mp4",
-  "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans-cover.jpg",
-  "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.en-GB.srt",
-  "status": "scheduled",
-  "scheduled_for": "2026-12-27T14:00:00Z",
-  "upload_post_job_id": "a0828177e6a646f290e4c8d19204ac35",
-  "platform": "youtube"
+  {
+   "time": "0:29",
+   "title": "Cronus overthrows the Sky"
+  },
+  {
+   "time": "0:55",
+   "title": "A father who swallows his children"
+  },
+  {
+   "time": "1:18",
+   "title": "Zeus hidden on Crete"
+  },
+  {
+   "time": "1:47",
+   "title": "The drink"
+  },
+  {
+   "time": "2:04",
+   "title": "The gods set free"
+  },
+  {
+   "time": "2:26",
+   "title": "Ten years of war: the Titanomachy"
+  },
+  {
+   "time": "3:00",
+   "title": "Into Tartarus"
+  },
+  {
+   "time": "3:22",
+   "title": "The Giants rise"
+  },
+  {
+   "time": "3:44",
+   "title": "Zeus rules from Olympus"
+  }
+ ],
+ "tags": [
+  "Theogony",
+  "Hesiod Theogony",
+  "Clash of the Titans",
+  "Titanomachy",
+  "Gigantomachy",
+  "Greek mythology",
+  "Greek myths explained",
+  "Cronus",
+  "Kronos",
+  "Zeus",
+  "Rhea and Cronus",
+  "Uranus Greek god",
+  "Tartarus",
+  "Olympian gods",
+  "Zeus vs Titans",
+  "origin of the Greek gods",
+  "Greek creation myth",
+  "animated mythology",
+  "impasto animation"
+ ],
+ "video_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.mp4",
+ "cover_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans-cover.jpg",
+ "srt_url": "https://raw.githubusercontent.com/cjavenue/everyday-frequency-youtube/main/videos/theogony-clash-of-the-titans/theogony-clash-of-the-titans.en-GB.srt",
+ "status": "withdrawn",
+ "platform": "youtube",
+ "cancelled_upload_post_job_id": "a0828177e6a646f290e4c8d19204ac35"
 }
