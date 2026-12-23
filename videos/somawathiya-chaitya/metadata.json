@@ -71,5 +71,9 @@
  "status": "scheduled",
  "platform": "youtube",
  "scheduled_for": "2026-12-27T14:00:00Z",
- "upload_post_job_id": "57a93deeb29848e384124d5ef64550f6"
+ "upload_post_job_id": "1ac0d3cfd8a34ab8986d83c9e33061e2",
+ "replaced_job_ids": [
+  "57a93deeb29848e384124d5ef64550f6"
+ ],
+ "revision": "flicker-free re-render, 23 Dec 2026"
 }
